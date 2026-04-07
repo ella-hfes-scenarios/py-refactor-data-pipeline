@@ -1,0 +1,21 @@
+id,name,email,department,salary,start_date,performance_score,location
+1,Alice Johnson,alice.johnson@company.com,Engineering,95000,2020-03-15,4.2,New York
+2,Bob Smith,bob.smith@company.com,Marketing,72000,2019-07-22,3.8,San Francisco
+3,Carol Williams,carol.williams@company.com,Engineering,105000,2018-01-10,4.7,New York
+4,David Brown,david.brown@company.com,Sales,68000,2021-06-01,3.2,Chicago
+5,Eve Davis,eve.davis@company.com,Engineering,112000,2017-11-20,4.9,San Francisco
+6,Frank Miller,frank.miller@company.com,HR,65000,2020-09-05,3.5,New York
+7,Grace Wilson,grace.wilson@company.com,Marketing,78000,2019-02-14,4.1,Chicago
+8,Henry Taylor,henry.taylor@company.com,Sales,71000,2021-03-30,2.9,San Francisco
+9,Ivy Anderson,ivy.anderson@company.com,Engineering,98000,2020-08-12,4.4,New York
+10,Jack Thomas,jack.thomas@company.com,HR,62000,2022-01-15,3.0,Chicago
+11,Karen Martinez,,Engineering,88000,2019-05-20,4.0,San Francisco
+12,Leo Garcia,leo.garcia@company.com,Marketing,75000,2020-11-08,invalid,New York
+13,Mia Robinson,mia.robinson@company.com,Sales,69000,2021-09-25,3.6,
+14,Noah Clark,noah.clark@company.com,Engineering,115000,2016-04-18,4.8,New York
+15,Olivia Lewis,olivia.lewis@company.com,Finance,82000,2020-02-28,4.3,San Francisco
+16,Peter Walker,peter.walker@company.com,Finance,79000,2019-10-10,3.9,Chicago
+17,Quinn Hall,quinn.hall@company.com,Engineering,102000,2018-06-22,4.5,New York
+18,Rachel Allen,rachel.allen@company.com,Marketing,,2020-04-15,3.7,San Francisco
+19,Sam Young,sam.young@company.com,Sales,73000,2021-12-01,3.3,Chicago
+20,Tina King,tina.king@company.com,HR,67000,2020-07-19,3.4,New York
